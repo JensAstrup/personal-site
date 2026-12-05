@@ -15,12 +15,6 @@ interface Project {
 
 const projects: Project[] = [
   {
-    name: 'Checkmark',
-    description: 'A to-do application built for keyboard power users.',
-    link: 'https://checkmark.day',
-    productHunt: null
-  },
-  {
     name: 'GBx',
     description: 'A harm reduction iOS app',
     link: 'https://apps.apple.com/us/app/gbx/id6749517571',
@@ -30,6 +24,12 @@ const projects: Project[] = [
         'https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1027854&theme=dark&t=1773975385430',
       imageAlt: 'GBx - Dose Responsibly | Product Hunt',
     },
+  },
+  {
+    name: 'Checkmark',
+    description: 'A to-do application built for keyboard power users.',
+    link: 'https://checkmark.day',
+    productHunt: null
   },
   {
     name: 'Spades (Archived)',
