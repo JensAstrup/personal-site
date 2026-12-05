@@ -32,7 +32,7 @@ const projects: Project[] = [
     },
   },
   {
-    name: 'Spades',
+    name: 'Spades (Archived)',
     description: 'A pointing poker application built to integrate seamlessly with Linear to provide teams with an easy way to foster discussion and easily set effort estimations.',
     link: 'https://spades.poker',
     productHunt: {
